@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>MODERN STUDIO — 댕댕의 합동 비서실</title>
-<meta name="description" content="A calm modern studio where your Pickle works beside you. Real-time chat, task board, and a resident desk critter." />
+<meta name="description" content="Modern Studio의 공간·채팅·작업 보드 정적 화면 미리보기." />
 <meta name="theme-color" content="#0d1013" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='34' r='22' fill='%2378e08e'/><circle cx='24' cy='30' r='5' fill='%23fff'/><circle cx='40' cy='30' r='5' fill='%23fff'/></svg>" />
 <link rel="stylesheet" href="./styles.css" />
@@ -19,7 +19,7 @@
         <span class="brand-mark" aria-hidden="true"></span>
         <span class="brand-text">
           <strong>MODERN STUDIO</strong>
-          <small id="roomLabel">room · main</small>
+          <small id="roomLabel">화면 미리보기</small>
         </span>
       </div>
       <div class="topbar-right">
@@ -27,7 +27,7 @@
           <span class="pill-ico">＋</span> 초대
         </button>
         <div class="members-mini" id="membersMini" aria-label="접속 중인 멤버"></div>
-        <span class="conn" id="conn" data-state="idle"><i></i><span>화면 미리보기 · 저장 꺼짐</span></span>
+        <span class="conn" id="conn" data-state="off"><i></i><span>화면 미리보기 · 입력·저장 없음</span></span>
       </div>
     </header>
 
@@ -437,7 +437,6 @@
 <!-- toast -->
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="./firebase-config.js"></script>
 <script src="./app.js"></script>
 </body>
 </html>
